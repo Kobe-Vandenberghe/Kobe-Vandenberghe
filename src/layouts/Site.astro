@@ -7,6 +7,7 @@ interface Props { title?: string; description?: string; section?: string; noinde
 const { title, description = profile.introduction, section, noindex = false } = Astro.props;
 const pageTitle = title ? `${title} — ${profile.name}` : `${profile.name} — Backend & DevOps`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
+const activityPath = pathFor('activity/');
 ---
 <!doctype html>
 <html lang="en">
@@ -15,7 +16,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     {section === 'home' && <meta name="google-site-verification" content="GNuIFSYR0zE_pH0bPuM2PNPdcQik0aV3nZ-ddF012rk" />}
     <meta name="description" content={description} />
-    <meta name="theme-color" content="#FAFAF8" />
+    <meta name="theme-color" content="#F5F3EA" />
     <link rel="icon" type="image/svg+xml" href={pathFor('favicon.svg')} />
     <link rel="canonical" href={canonical} />
     <meta property="og:title" content={pageTitle} />
@@ -27,23 +28,25 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header shell">
-      <a class="wordmark" href={pathFor()} aria-current={section === 'home' ? 'page' : undefined}>Kobe Vandenberghe<span class="accent">.</span></a>
-      <nav aria-label="Main navigation">
-        <a href={pathFor()} aria-current={section === 'home' ? 'page' : undefined}>Home</a>
-        <a href={pathFor('activity/')} aria-current={section === 'activity' ? 'page' : undefined}>Activity</a>
-        <a href={pathFor('about/')} aria-current={section === 'about' ? 'page' : undefined}>About</a>
-        <a class="cv-link" href={pathFor('cv/kobe-vandenberghe-cv.pdf')} download>CV <span aria-hidden="true">↓</span><span class="sr-only"> (PDF download)</span></a>
-        <a class="github-nav" href={profile.github}>GitHub <span aria-hidden="true">↗</span></a>
-      </nav>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="wordmark" href={pathFor()} aria-current={section === 'home' ? 'page' : undefined}><span class="monogram" aria-hidden="true">KV</span>{profile.name}</a>
+        <nav aria-label="Main navigation">
+          <a href={activityPath} aria-current={section === 'activity' ? (Astro.url.pathname === activityPath ? 'page' : 'location') : undefined}>Activity</a>
+          <a href={pathFor('about/')} aria-current={section === 'about' ? 'page' : undefined}>About</a>
+          <a class="cv-link" href={pathFor('cv/kobe-vandenberghe-cv.pdf')} download>CV <span aria-hidden="true">↓</span><span class="sr-only"> (PDF download)</span></a>
+        </nav>
+      </div>
     </header>
     <main id="main" class="shell" tabindex="-1"><slot /></main>
-    <footer class="site-footer shell">
-      <span>© {new Date().getFullYear()} {profile.name}</span>
-      <div class="footer-links">
-        <a href={profile.github}>GitHub</a>
-        <a href={profile.linkedin}>LinkedIn</a>
-        <a href={pathFor('exports/kobe-vandenberghe-portfolio.pdf')} download>Portfolio PDF <span aria-hidden="true">↓</span></a>
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <span>© {new Date().getFullYear()} {profile.name}</span>
+        <div class="footer-links">
+          <a href={profile.github}>GitHub <span aria-hidden="true">↗</span></a>
+          <a href={profile.linkedin}>LinkedIn <span aria-hidden="true">↗</span></a>
+          <a href={pathFor('exports/kobe-vandenberghe-portfolio.pdf')} download>Portfolio PDF <span aria-hidden="true">↓</span></a>
+        </div>
       </div>
     </footer>
   </body>
