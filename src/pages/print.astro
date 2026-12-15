@@ -22,7 +22,7 @@ const articles = await Promise.all(entries.map(async (entry) => ({ entry, ...(aw
       <h2 id="work-heading">How I work</h2>
       <p class="prose work-copy">{profile.howIWork}</p>
     </section>
-    <section class="snapshot-about"><h2>About</h2><AboutContent /></section>
+    <section class="snapshot-about"><h2>About</h2><AboutContent hackathonHref="#hack-the-future-2026-jury-winner" /></section>
     <section class="snapshot-index"><h2>Activity</h2>{entries.length > 0 ? <ol>{entries.map((entry) => <li><a href={`#${entry.id}`}>{entry.data.title}</a><span class="meta"> — {formatDate(entry.data.date)} · {typeLabel(entry.data.type)} · {readingTime(entry)} min read</span></li>)}</ol> : <p class="empty-state">Nothing published yet.</p>}</section>
     {articles.map(({ entry, Content }) => <article class="snapshot-article" id={entry.id}><header class="article-heading"><p class="meta">{formatDate(entry.data.date)} · {typeLabel(entry.data.type)}</p><h2>{entry.data.title}</h2><p class="page-deck">{entry.data.summary}</p><p class="print-source">Source: <a href={new URL(pathFor(`activity/${entry.id}/`), Astro.site).href}>{new URL(pathFor(`activity/${entry.id}/`), Astro.site).href}</a></p></header>{entry.data.hero && <figure><img src={pathFor(entry.data.hero.src)} alt={entry.data.hero.alt} />{entry.data.hero.caption && <figcaption>{entry.data.hero.caption}</figcaption>}</figure>}<div class="prose"><Content /></div></article>)}
   </div>

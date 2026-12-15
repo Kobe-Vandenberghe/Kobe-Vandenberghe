@@ -5,7 +5,7 @@ export const profile = {
   github: 'https://github.com/Kobe-Vandenberghe',
   linkedin: 'https://www.linkedin.com/in/kobe-vandenberghe/',
   introduction:
-    'I’m interested in building software systems, from reliable .NET backends to AI agents that can use tools, follow instructions, and work with useful context.',
+    'I like figuring out what’s worth building and carrying the idea through to working software. .NET is my usual starting point, and AI agents help me explore ideas and move faster.',
   howIWork:
     'I like working close to the people using the software and taking a problem from a rough idea to something they can use. I work mainly with .NET and use AI agents to move faster once I’ve worked out what’s worth building.',
 };
