@@ -13,7 +13,7 @@
   --paper: #f5f3ea;
   --surface: #fcfaf4;
   --ink: #22241d;
-  --muted: #56584c;
+  --muted: #484b3e;
   --line: #c9c8b9;
   --lime: #deed81;
   --accent: #42501b;
@@ -70,7 +70,7 @@ figcaption { color: var(--muted); font-size: .875rem; margin-top: .75rem; }
 @media (min-width: 58rem) {
   .home-intro { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: clamp(1.5rem, 4vw, 4rem); }
   .home-intro h1 { font-size: clamp(3rem, 7vw, 6.6rem); }
-  .hero-copy { padding-inline-start: 1.25rem; border-inline-start: 3px solid var(--lime); }
+  .hero-copy { padding-inline-start: 1.25rem; border-inline-start: 3px solid var(--accent); }
 }
 
 .recent-section, .work-section { margin-top: clamp(3rem, 6vw, 5.5rem); }
@@ -101,6 +101,7 @@ figcaption { color: var(--muted); font-size: .875rem; margin-top: .75rem; }
 .activity-cards .activity-time { margin-top: auto; padding-top: .75rem; }
 .activity-cards .row-arrow { grid-column: 2; grid-row: 2; }
 .activity-cards .activity-details { margin-bottom: 1rem; }
+.activity-cards .entry-type { background: #edf1c5; }
 
 .page-heading { padding-block: clamp(2.75rem, 7vw, 6rem) clamp(2rem, 5vw, 3.75rem); }
 .archive-heading { border-bottom: 1px solid var(--ink); }
