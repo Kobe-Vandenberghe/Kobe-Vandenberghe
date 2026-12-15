@@ -58,7 +58,7 @@ figcaption { color: var(--muted); font-size: .875rem; margin-top: .75rem; }
 .footer-inner { padding-block: 1.6rem; font-size: .875rem; }
 .footer-links a:hover { color: var(--lime); }
 
-.home-intro { display: grid; gap: 1.5rem; align-items: end; margin-top: clamp(1.75rem, 5vw, 4.5rem); padding-block: clamp(2rem, 6vw, 5.5rem); border-block: 1px solid var(--ink); }
+.home-intro { display: grid; gap: 1.5rem; align-items: end; padding-block: clamp(2rem, 4vw, 3.75rem) clamp(2rem, 5vw, 4.5rem); border-bottom: 1px solid var(--ink); }
 .home-intro h1 { font-size: clamp(2.5rem, 12.3vw, 5.75rem); line-height: .96; text-wrap: initial; }
 .intro-copy, .page-deck { max-width: 59ch; margin-top: 1.25rem; color: var(--muted); font-size: clamp(1.0625rem, 1.65vw, 1.25rem); }
 .hero-copy .intro-copy { max-width: 43ch; margin-top: 0; }
@@ -159,6 +159,8 @@ figcaption { color: var(--muted); font-size: .875rem; margin-top: .75rem; }
 @media (min-width: 48rem) {
   .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .activity-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .activity-cards li { grid-row: span 4; grid-template-rows: subgrid; row-gap: 0; }
+  .activity-cards .activity-body { display: grid; grid-row: 2 / span 3; grid-template-rows: subgrid; row-gap: 0; }
   .archive-year { display: grid; grid-template-columns: minmax(7rem, 1fr) minmax(0, 3fr); gap: 2rem; }
   .archive-year .activity-list { border-bottom: 1px solid var(--line); }
   .about-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr); column-gap: clamp(1.5rem, 5vw, 5rem); }
