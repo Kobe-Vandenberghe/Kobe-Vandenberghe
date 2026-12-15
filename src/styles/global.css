@@ -196,3 +196,42 @@ figcaption { color: var(--color-secondary); font-size: .875rem; margin-top: .5re
   .prose table { display: table; font-size: 9pt; }
   a { color: inherit; }
 }
+
+
+/* Home page refresh */
+:root {
+  --color-canvas: #f7f8fc;
+  --color-ink: #17213b;
+  --color-secondary: #59647a;
+  --color-accent: #5145cd;
+  --color-rule: #dce1ec;
+}
+::selection { background: #d8d5ff; color: #17213b; }
+.home-intro {
+  margin-top: 2rem;
+  padding: clamp(3rem, 8vw, 6rem) clamp(1.5rem, 6vw, 5rem);
+  border-radius: 1.25rem;
+  background: #202a53;
+  color: #fff;
+}
+.home-intro::after { content: none; }
+.home-intro .eyebrow { color: #8fe0ce; }
+.home-intro h1 .accent { color: #f4a58c; }
+.home-intro .intro-copy { color: #dce2f4; }
+.home-intro a { color: #fff; }
+.home-intro a:hover { color: #8fe0ce; }
+.focus-section { border-top: 0; padding-top: 3rem; }
+.focus-grid { gap: 0; border-top: 1px solid var(--color-rule); }
+.focus-item { padding: 1.5rem 1rem 1.5rem 0; border-bottom: 1px solid var(--color-rule); }
+.focus-item:nth-child(3) { border-left: 3px solid #5145cd; padding-left: 1rem; }
+.focus-item:nth-child(1) .focus-number { color: #d36d50; }
+.focus-item:nth-child(2) .focus-number { color: #198b7d; }
+.focus-item:nth-child(3) .focus-number,
+.focus-item:nth-child(3) h3 { color: #5145cd; }
+.focus-tools { color: #5145cd; }
+@media (max-width: 767px) {
+  .home-intro { margin-top: 1.25rem; padding: 3rem 1.5rem; border-radius: 1rem; }
+  .focus-grid { border-top: 0; }
+  .focus-item { padding: 1.25rem 0; }
+  .focus-item:nth-child(3) { padding-left: .875rem; }
+}

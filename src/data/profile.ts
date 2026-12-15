@@ -5,7 +5,7 @@ export const profile = {
   github: 'https://github.com/Kobe-Vandenberghe',
   linkedin: 'https://www.linkedin.com/in/kobe-vandenberghe/',
   introduction:
-    'I’m interested in how software systems are designed, deployed, and kept running. My focus is backend development with .NET, DevOps, and system architecture.',
+    'I’m interested in building software systems, from reliable .NET backends to AI agents that can use tools, follow instructions, and work with useful context.',
 };
 
 export const interests = [
@@ -23,9 +23,9 @@ export const interests = [
   },
   {
     number: '03',
-    title: 'Agentic systems',
-    description: 'Building AI agent workflows with MCP, agent tools, and reusable skills. I’m interested in how runtimes give agents the right instructions and context.',
-    tools: 'MCP · Agent skills · Agent tools',
+    title: 'AI agents & agentic systems',
+    description: 'Designing AI agents that use tools, follow reusable skills, and work with the right context. I’m interested in the runtimes and integrations that make agents useful and dependable.',
+    tools: 'AI agents · MCP · Agent skills · Tool use',
   },
 ];
 
