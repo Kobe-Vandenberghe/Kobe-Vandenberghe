@@ -13,6 +13,9 @@ try {
   const articles = (await readdir('dist/activity', { withFileTypes: true })).filter((entry) => entry.isDirectory());
   const routes = ['/', '/about/', '/activity/', ...articles.map((entry) => `/activity/${entry.name}/`), '/404.html', '/print/'];
   const checked = new Set();
+  await page.goto(`${server.origin}${server.prefix}/`);
+  const workCopy = await page.locator('.work-section .work-copy').textContent();
+  assert(workCopy?.trim(), 'Homepage must include the How I work summary');
   await mkdir('tmp/qa', { recursive: true });
 
   for (const route of routes) {
@@ -25,7 +28,7 @@ try {
       assert(await page.title(), `${route} needs a title`);
       assert(await page.locator('meta[name="description"]').getAttribute('content'));
       if (route === '/print/') {
-        assert.equal(await page.locator('.snapshot-interests .focus-item').count(), 3, 'Portfolio PDF source must include homepage interests');
+        assert.equal(await page.locator('.snapshot .work-copy').textContent(), workCopy, 'Portfolio PDF source must include the homepage How I work summary');
         assert.equal(await page.locator('.snapshot-index').count(), 1, 'Portfolio PDF source must include the activity index');
         assert.equal(await page.locator('.snapshot-index li').count(), articles.length, 'Activity index must include every published article');
         assert.equal(await page.locator('.snapshot-article').count(), articles.length, 'Portfolio PDF source must include every published article');

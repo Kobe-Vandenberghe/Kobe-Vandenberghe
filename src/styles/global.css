@@ -73,13 +73,13 @@ figcaption { color: var(--muted); font-size: .875rem; margin-top: .75rem; }
   .hero-copy { padding-inline-start: 1.25rem; border-inline-start: 3px solid var(--lime); }
 }
 
-.recent-section, .focus-section { margin-top: clamp(3rem, 6vw, 5.5rem); }
+.recent-section, .work-section { margin-top: clamp(3rem, 6vw, 5.5rem); }
+.work-section { padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.work-copy { max-width: 62ch; }
 .section-heading { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .25rem 1rem; margin-bottom: 1.25rem; }
 .quiet-link { display: inline-flex; align-items: baseline; gap: .45rem; padding-block: .35rem; font: 650 .9375rem/1.4 var(--display); }
-.focus-grid, .skills-grid { display: grid; gap: 1px; border: 1px solid var(--line); background: var(--line); }
-.focus-item, .skills-grid > div { min-width: 0; padding: clamp(1rem, 2.5vw, 1.7rem); background: var(--surface); }
-.focus-item > p:not(.meta) { margin-top: .65rem; color: var(--muted); }
-.focus-item .focus-tools { margin-top: .9rem; color: var(--accent); }
+.skills-grid { display: grid; gap: 1px; border: 1px solid var(--line); background: var(--line); }
+.skills-grid > div { min-width: 0; padding: clamp(1rem, 2.5vw, 1.7rem); background: var(--surface); }
 
 .activity-list { display: grid; }
 .activity-list li { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) max-content; column-gap: 1rem; padding: 1.35rem 0; border-top: 1px solid var(--line); }
@@ -146,7 +146,7 @@ figcaption { color: var(--muted); font-size: .875rem; margin-top: .75rem; }
 
 .snapshot { max-width: 58rem; margin-inline: auto; }
 .print-tools { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
-.snapshot-interests .focus-grid, .snapshot-about > h2 + div { margin-top: 1rem; }
+.snapshot .work-copy, .snapshot-about > h2 + div { margin-top: 1rem; }
 .snapshot-about, .snapshot-index, .snapshot-article { margin-block: 3rem; }
 .snapshot-index ol { list-style: decimal; padding-inline-start: 1.5rem; margin-top: 1rem; }
 .snapshot-index li + li { margin-top: .5rem; }
@@ -156,7 +156,7 @@ figcaption { color: var(--muted); font-size: .875rem; margin-top: .75rem; }
 .print-source { color: var(--muted); overflow-wrap: anywhere; }
 
 @media (min-width: 48rem) {
-  .focus-grid, .skills-grid, .activity-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .skills-grid, .activity-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .archive-year { display: grid; grid-template-columns: minmax(7rem, 1fr) minmax(0, 3fr); gap: 2rem; }
   .archive-year .activity-list { border-bottom: 1px solid var(--line); }
   .about-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr); column-gap: clamp(1.5rem, 5vw, 5rem); }
@@ -187,8 +187,8 @@ figcaption { color: var(--muted); font-size: .875rem; margin-top: .75rem; }
   .prose h2 { font-size: 15pt; }
   .prose pre { white-space: pre-wrap; overflow-wrap: anywhere; overflow: visible; font-size: 8pt; }
   .prose table { display: table; }
-  .focus-grid, .skills-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; }
-  .focus-item, .skills-grid > div { padding: 3mm; background: white; break-inside: avoid; }
+  .skills-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; }
+  .skills-grid > div { padding: 3mm; background: white; break-inside: avoid; }
   .skills-section { margin-top: 6mm; }
   .snapshot-about, .snapshot-index, .snapshot-article { break-before: page; margin: 0; }
   figure, img, .language-row { break-inside: avoid; }
