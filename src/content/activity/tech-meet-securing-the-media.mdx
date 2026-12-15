@@ -7,6 +7,8 @@ tags: [Cybersecurity, Media, Infrastructure]
 schoolRequired: false
 ---
 
+import { pathFor } from '../../lib/urls';
+
 On 8 December, I attended a Tech & Meet session presented by Gerben Dierick, CISO at VRT. The presentation explored the cybersecurity challenges of a national broadcaster and offered insight into the technological infrastructure behind modern media production.
 
 Of the Tech & Meet sessions I attended, this was the one I found most interesting, particularly because of the combination of software, physical infrastructure, and operational challenges within the media industry.
@@ -19,7 +21,7 @@ When a vulnerability is discovered in a physical product, developing a security 
 
 Similar challenges exist within the media industry, where organisations rely on a wide range of specialised hardware and software. Gerben also presented cybersecurity recommendations from the European Broadcasting Union (EBU) for media technology vendors.
 
-<img src="/images/tech-meet-ebu-cybersecurity-crop.jpg" alt="Gerben Dierick presenting the European Broadcasting Union's cybersecurity recommendations for media technology vendors." />
+<img src={pathFor('images/tech-meet-ebu-cybersecurity-crop.jpg')} alt="Gerben Dierick presenting the European Broadcasting Union's cybersecurity recommendations for media technology vendors." />
 
 ## Security versus business continuity
 
@@ -27,7 +29,7 @@ Another aspect I found particularly interesting was Gerben's combined responsibi
 
 For a national broadcaster, where live television, radio, and news coverage depend on continuous availability, this creates an especially challenging balance.
 
-<img src="/images/tech-meet-securing-media-production.jpg" alt="An overview of the technical infrastructure behind modern broadcasting and media production." />
+<img src={pathFor('images/tech-meet-securing-media-production.jpg')} alt="An overview of the technical infrastructure behind modern broadcasting and media production." />
 
 ## Personal reflection
 

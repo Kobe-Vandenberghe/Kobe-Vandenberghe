@@ -11,6 +11,8 @@ hero:
   caption: Nick Foulon presenting the 2025 cyberattack on Polish energy infrastructure.
 ---
 
+import { pathFor } from '../../lib/urls';
+
 On 1 December, I attended a Tech & Meet session about the security of operational technology (OT) and critical infrastructure. The evening featured two speakers, Nick Foulon from NVISO Security and Tijl Deneut, who approached the subject through real-world incidents and practical demonstrations.
 
 As a software engineering student, I am more familiar with traditional IT environments than with industrial control systems. This session offered an opportunity to explore a different domain of cybersecurity.
@@ -19,11 +21,11 @@ As a software engineering student, I am more familiar with traditional IT enviro
 
 Nick Foulon presented a case study of the cyberattack on Polish energy infrastructure on 29 December 2025, illustrating the potential consequences of cyberattacks targeting physical infrastructure.
 
-<img src="/images/ot-security-polish-energy.jpg" alt="Nick Foulon presenting the 2025 cyberattack on Polish energy infrastructure." />
+<img src={pathFor('images/ot-security-polish-energy.jpg')} alt="Nick Foulon presenting the 2025 cyberattack on Polish energy infrastructure." />
 
 Tijl Deneut explored the differences between IT and OT security and demonstrated an attack within a simulated chemical plant environment.
 
-<img src="/images/ot-security-it-ot.jpg" alt="Tijl Deneut explaining the differences between IT and OT security, particularly the importance of operational availability." />
+<img src={pathFor('images/ot-security-it-ot.jpg')} alt="Tijl Deneut explaining the differences between IT and OT security, particularly the importance of operational availability." />
 
 An interesting distinction between IT and OT is the importance of availability. In industrial environments, restarting a system to install a security update can interrupt production. Consequently, older systems and protocols often remain operational for extended periods, even when more secure alternatives are available.
 
