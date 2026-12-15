@@ -11,7 +11,8 @@ export const profile = {
 };
 
 export const skills = [
-  { title: 'Backend', items: ['C# / .NET', 'ASP.NET Core', 'Entity Framework Core', 'Clean Architecture', 'PostgreSQL / SQL'] },
-  { title: 'Cloud & delivery', items: ['Azure / Container Apps', 'Docker', 'GitHub Actions', 'Terraform', 'Linux'] },
-  { title: 'Agents & infrastructure', items: ['Model Context Protocol (MCP)', 'AI agent workflows', 'Agent tools & skills', 'Custom agent runtimes', 'RabbitMQ / MQTT'] },
+  { title: 'Backend', items: ['C# / .NET 10', 'ASP.NET Core', 'Entity Framework Core', 'Clean Architecture', 'PostgreSQL / SQL'] },
+  { title: 'Cloud & delivery', items: ['Microsoft Azure / Container Apps', 'GitHub Actions', 'Docker'] },
+  { title: 'Infrastructure', items: ['Terraform', 'Linux', 'RabbitMQ / MQTT'] },
+  { title: 'Agents & AI', items: ['Model Context Protocol (MCP)', 'AI agent workflows', 'Agent tools & skills', 'Custom agent runtimes'] },
 ];

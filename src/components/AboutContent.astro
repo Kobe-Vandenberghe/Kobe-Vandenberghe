@@ -8,9 +8,9 @@ import { skills } from '../data/profile';
 </div>
 <section class="skills-section" aria-labelledby="skills-heading">
   <h2 id="skills-heading">Tools I work with</h2>
+  <p class="skills-note">I usually reach for .NET 10 and the Microsoft stack. I know them well enough to move quickly and understand what I’ll need to maintain. I still ask whether a different stack would solve a problem worth the extra complexity, especially if it makes the code harder for me to read or maintain.</p>
   <div class="skills-grid">
     {skills.map((group) => <div><h3>{group.title}</h3><ul>{group.items.map((item) => <li>{item}</li>)}</ul></div>)}
   </div>
-  <p class="skills-note">My main stack is .NET. These are tools I’ve used across backend, cloud, and infrastructure work; I’m continuing to develop my experience with them.</p>
 </section>
 <div class="language-row"><span class="meta">LANGUAGES</span><p>Dutch <span class="muted">Native</span><span class="language-divider" aria-hidden="true">/</span> English <span class="muted">C1</span></p></div>
