@@ -8,18 +8,17 @@ const entries = (await publishedActivity()).slice(0, 3);
 ---
 <Site section="home">
   <section class="home-intro" aria-labelledby="intro-heading">
-    <div class="hero-copy">
+    <div>
       <p class="eyebrow meta">{profile.role} <span aria-hidden="true">/</span> Belgium</p>
       <h1 id="intro-heading">Kobe<br />Vandenberghe</h1>
+    </div>
+    <div class="hero-copy">
       <p class="intro-copy">{profile.introduction}</p>
       <div class="intro-links">
         <a class="action-link" href={pathFor('cv/kobe-vandenberghe-cv.pdf')} download>Download CV <span aria-hidden="true">↓</span><span class="sr-only"> (PDF)</span></a>
         <a href={profile.github}>GitHub <span aria-hidden="true">↗</span></a>
         <a href={profile.linkedin}>LinkedIn <span aria-hidden="true">↗</span></a>
       </div>
-    </div>
-    <div class="hero-art" aria-hidden="true">
-      <img src={pathFor('images/portfolio-cover.webp')} width="1200" height="900" alt="" fetchpriority="high" />
     </div>
   </section>
   {entries.length > 0 && <section class="recent-section" aria-labelledby="recent-heading">
