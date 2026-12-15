@@ -8,8 +8,8 @@ import { skills } from '../data/profile';
   <p>I’m still a student, with plenty to learn. I like problems that push beyond a standard CRUD application and give me a reason to understand how a system works.</p>
 </div>
 <section class="skills-section" aria-labelledby="skills-heading">
-  <div class="section-heading"><h2 id="skills-heading">Tools I work with</h2><span class="meta">TECHNICAL SKILLS</span></div>
-  <div class="skills-grid grid gap-8 md:grid-cols-3">
+  <h2 id="skills-heading">Tools I work with</h2>
+  <div class="skills-grid">
     {skills.map((group) => <div><h3>{group.title}</h3><ul>{group.items.map((item) => <li>{item}</li>)}</ul></div>)}
   </div>
   <p class="skills-note">My main stack is .NET. These are tools I’ve used across backend, cloud, and infrastructure work; I’m continuing to develop my experience with them.</p>

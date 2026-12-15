@@ -10,19 +10,16 @@ export const profile = {
 
 export const interests = [
   {
-    number: '01',
     title: 'Backend & architecture',
     description: 'Building with .NET and ASP.NET Core. I enjoy thinking about how services, data, and responsibilities fit together.',
     tools: '.NET · ASP.NET Core · PostgreSQL',
   },
   {
-    number: '02',
     title: 'DevOps & infrastructure',
     description: 'Taking software beyond the application: deployments, automation, and the systems that keep it running.',
     tools: 'Azure · Docker · GitHub Actions',
   },
   {
-    number: '03',
     title: 'AI agents & agentic systems',
     description: 'Designing AI agents that use tools, follow reusable skills, and work with the right context. I’m interested in the runtimes and integrations that make agents useful and dependable.',
     tools: 'AI agents · MCP · Agent skills · Tool use',

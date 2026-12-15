@@ -12,13 +12,13 @@ const { Content } = await render(entry);
 ---
 <Site title={entry.data.title} description={entry.data.summary} section="activity">
   <article class="article-page">
-    <a class="back-link" href={pathFor('activity/')}><span aria-hidden="true">←</span> Activity</a>
     <header class="article-heading">
-      <p class="meta article-meta"><time datetime={entry.data.date}>{formatDate(entry.data.date)}</time> <span aria-hidden="true">·</span> {typeLabel(entry.data.type)} <span aria-hidden="true">·</span> {readingTime(entry)} min read</p>
+      <a class="back-link quiet-link" href={pathFor('activity/')}><span aria-hidden="true">←</span> Activity</a>
+      <p class="meta article-meta"><span class="entry-type">{typeLabel(entry.data.type)}</span> <time datetime={entry.data.date}>{formatDate(entry.data.date)}</time> <span>{readingTime(entry)} min read</span></p>
       <h1>{entry.data.title}</h1>
       <p class="page-deck">{entry.data.summary}</p>
     </header>
-    {entry.data.hero && <figure><img src={pathFor(entry.data.hero.src)} alt={entry.data.hero.alt} />{entry.data.hero.caption && <figcaption>{entry.data.hero.caption}</figcaption>}</figure>}
+    {entry.data.hero && <figure class="article-hero"><img src={pathFor(entry.data.hero.src)} alt={entry.data.hero.alt} />{entry.data.hero.caption && <figcaption>{entry.data.hero.caption}</figcaption>}</figure>}
     <div class="prose"><Content /></div>
     <div class="article-end"><a class="quiet-link" href={pathFor('activity/')}><span aria-hidden="true">←</span> All activity</a><a class="quiet-link" href={pathFor(`exports/activity-${entry.id}.pdf`)} download>Download article PDF <span aria-hidden="true">↓</span></a></div>
   </article>
