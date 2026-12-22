@@ -23,6 +23,6 @@
     "astro": "7.4.13",
     "playwright": "1.65.1",
     "tailwindcss": "4.3.5",
-    "typescript": "6.0.3"
+    "typescript": "7.0.2"
   }
 }
